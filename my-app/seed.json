@@ -1,0 +1,132 @@
+{
+  "version": 0,
+  "profile": {
+    "name": "Logan Endes",
+    "role": "AI & Software Engineer",
+    "bio": "I study computer science at Rochester Institute of Technology. I build tools with computer vision and language models, and occasionally design my own hardware.",
+    "skills": "Python, PyTorch, OpenCV, Transformers, Java, C++, C#, TypeScript, Go, React, SQL, Docker, Azure, KiCad, Japanese (intermediate)",
+    "github": "https://github.com/Log45",
+    "linkedin": "https://www.linkedin.com/in/logan-endes/",
+    "email": "logan-endes@mail.rit.edu",
+    "portrait": "",
+    "resume": "/resume.pdf"
+  },
+  "projects": [
+    {
+      "title": "Fencing Referee",
+      "description": "Application that uses an ensemble of computer vision models to score sabre fencing bouts live.",
+      "category": "Computer vision",
+      "demo": "",
+      "repo": "https://github.com/log45/Fencing-Judge-AI",
+      "embed": "",
+      "media": []
+    },
+    {
+      "title": "Notetaker",
+      "description": "A command line interface that uses large language models to take notes on mp3 recordings of lectures.",
+      "category": "Language models",
+      "demo": "",
+      "repo": "https://github.com/log45/Notetaker",
+      "embed": "",
+      "media": []
+    },
+    {
+      "title": "Custom Keyboard Design",
+      "description": "A custom PCB for a keyboard powered by a Raspberry Pi Pico.",
+      "category": "Hardware",
+      "demo": "",
+      "repo": "https://github.com/log45/keyboard-design",
+      "embed": "",
+      "media": []
+    },
+    {
+      "title": "Alarm Clock Game",
+      "description": "A simon-says game to help users ensure they are awake before turning off an alarm.",
+      "category": "Memory game",
+      "demo": "memory",
+      "repo": "https://github.com/log45/Alarm-Clock-Game",
+      "embed": "",
+      "media": []
+    },
+    {
+      "title": "Interest Calculator",
+      "description": "A GUI application to calculate simple and compound interest.",
+      "category": "Finance",
+      "demo": "interest",
+      "repo": "",
+      "embed": "",
+      "media": []
+    },
+    {
+      "title": "Mol Scale",
+      "description": "A calculator that computes the number of mols in a given compound.",
+      "category": "Chemistry",
+      "demo": "mol",
+      "repo": "",
+      "embed": "",
+      "media": []
+    },
+    {
+      "title": "CSH Slurm",
+      "description": "Workload manager for internal use by Computer Science House.",
+      "category": "Systems",
+      "demo": "",
+      "repo": "",
+      "embed": "",
+      "media": []
+    }
+  ],
+  "education": [
+    {
+      "title": "Rochester Institute of Technology",
+      "dates": "Enrolled in 2022",
+      "organization": "Computer Science · BS / MS",
+      "description": "Advanced Certificate in Artificial Intelligence\nMinor in Japanese Language and Culture\nCumulative GPA: 3.61\n* Graduate course\n\nFall 2022\n3.65 Term GPA\nComputer Science 1\nUniversity Physics 1\nDiscrete Mathematics\nPrinciples of Microeconomics\nIntroduction to Environmental Studies\n\nSpring 2023\n3.76 Term GPA\nComputer Science 2\nIntroduction to Computer Science Theory\nProbability and Statistics\nBeginning Japanese 1\n\nFall 2023\n3.56 Term GPA\nThe Mechanics of Programming\nIntroduction to Software Engineering\nPrinciples of Data Management\nBeginning Japanese 2\nThe United States and Japan\n\nFall 2024\n3.27 Term GPA\nAnalysis of Algorithms\nIntroduction to Artificial Intelligence\nIntroduction to Machine Learning*\nIntermediate Japanese 1\nPractical Writing and Speaking in Japanese\n\nSpring 2025\n3.67 Term GPA\nNeural Networks and Machine Learning*\nLarge Language Models\nConcepts of Parallel and Distributed Systems\nIntermediate Japanese 2\nPractical Reading and Speaking in Japanese\n\nSummer 2025\n3.89 Term GPA\nIntroduction to Big Data*\nProgramming Language Concepts\nProfessional Communications\n\nFall 2025\nTBD Term GPA\nDatabase System Implementation*\nFoundations of Computer Vision*\nComputational Geometry*\nAdvanced Databases: Graph Databases*\nQuantum Machine Learning*\nJapanese for Science & Technology"
+    },
+    {
+      "title": "Rowan College at Burlington County",
+      "dates": "2023 – 2024",
+      "organization": "College coursework",
+      "description": "Summer 2023\nLinear Algebra\n\nSpring 2024\nMachine and Assembler Language Programming\nIntermediate Student Research: Neural Networks"
+    },
+    {
+      "title": "Pennsauken High School",
+      "dates": "2022",
+      "organization": "High school",
+      "description": "Graduated: 2022\n4.4 GPA\nSAT: 1520/1600\nAP Calc AB: 4\nAP Calc BC: 3\nAP US History: 4\nAP English Language and Composition: 4\nAP English Literature and Composition: 5\nAP Chemistry: 3\nAP Latin: 2\nAP Computer Science Principles: 4\nAP Psychology: 4\nAP Government and Politics: 4"
+    }
+  ],
+  "experience": [
+    {
+      "title": "Part-time AI Engineer",
+      "organization": "Ecolab",
+      "dates": "August 2024 - March 2025",
+      "description": "Collaborated with senior engineers to bring AI assistants to customers in the restaurant industry."
+    },
+    {
+      "title": "AI Software Engineer Co-op",
+      "organization": "Ecolab",
+      "dates": "January 2024 - August 2024",
+      "description": "Fine-tuned YOLO object detection models to detect food items in kitchen footage."
+    },
+    {
+      "title": "Student Laboratory Instructor",
+      "organization": "Rochester Institute of Technology",
+      "dates": "August 2023 - December 2023",
+      "description": "Aided students during Computer Science 1 lab periods."
+    },
+    {
+      "title": "AI Research Intern",
+      "organization": "Brookhaven National Laboratory",
+      "dates": "June 2023 - August 2023",
+      "description": "Researched the use of Large Language AI Models (LLMs) for medical isotope development."
+    },
+    {
+      "title": "Customer Service Associate",
+      "organization": "Wawa",
+      "dates": "June 2020 - March 2023",
+      "description": "Created custom sandwiches and drinks in the deli, operated the cash register, and assisted customers."
+    }
+  ],
+  "folders": []
+}
